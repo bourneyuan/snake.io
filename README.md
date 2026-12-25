@@ -3,7 +3,7 @@
 A real-time, browser-based multiplayer snake game built with Node.js, Express,
 Socket.io, and the HTML Canvas API.
 
-![Gameplay](assets/gameplay.png)
+![Gameplay with long NPC snakes](assets/gameplay-long-npcs.png)
 
 ## Features
 
